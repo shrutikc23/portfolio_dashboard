@@ -285,7 +285,6 @@ const PortfolioDashboard: React.FC = () => {
                       <td className="py-4 px-4">
                         <div>
                           <p className="font-semibold">{holding.company}</p>
-                          <p className={`text-xs ${textSecondary}`}>{holding.sector}</p>
                         </div>
                       </td>
                       <td className="py-4 px-4 font-mono font-semibold">{holding.ticker}</td>
